@@ -13,7 +13,6 @@ function empty(t){return `<div class="empty">${t}</div>`}
 function render(){
  $('#homeCats').innerHTML=catalog.categories.length?catalog.categories.slice(0,10).map(categoryCard).join(''):empty('Kategoriler yakında burada olacak.');
  $('#allCats').innerHTML=catalog.categories.length?catalog.categories.map(categoryCard).join(''):empty('Kategoriler yönetim panelinden eklendiğinde burada görüntülenecek.');
- $('#homeCampaigns').innerHTML=catalog.campaigns.length?catalog.campaigns.slice(0,3).map(campaignCard).join(''):empty('Güncel kampanyalarımız yakında burada.');
  $('#allCampaigns').innerHTML=catalog.campaigns.length?catalog.campaigns.map(campaignCard).join(''):empty('Yayınlanan kampanyalar burada görüntülenecek.');
  $('#homeProducts').innerHTML=catalog.products.length?catalog.products.slice(0,5).map(productCard).join(''):empty('Ürün kataloğumuz hazırlanıyor. Ürünler eklendiğinde burada görebilirsiniz.');
  $('#allProducts').innerHTML=catalog.products.length?catalog.products.map(productCard).join(''):'';
