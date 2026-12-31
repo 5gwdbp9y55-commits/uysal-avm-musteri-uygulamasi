@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#701331"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon.svg">
+<title>Uysal AVM | Eviniz için her şey</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#" data-go="home" aria-label="Uysal AVM ana sayfa"><div class="logo">U</div><div><b>UYSAL AVM</b><small>EVİNİZ İÇİN HER ŞEY</small></div></a>
+  <button class="round" id="refresh" aria-label="Yenile">↻</button>
+</header>
+<main id="app">
+<section id="home" class="page active">
+  <div class="hero-wrap">
+    <div class="hero-copy"><span class="eyebrow">UYSAL AVM • YENİŞEHİR & İZNİK</span><h1>Eviniz için<br><em>aradığınız her şey.</em></h1><p>Yaşam alanlarınıza değer katan ürünleri ve güncel fırsatları keşfedin.</p><button class="light" data-go="categories">Kataloğu keşfet <b>↗</b></button><div class="hero-note"><i></i> Mağazalarımızdan kolayca bilgi alın</div></div>
+    <div class="hero-art" aria-label="Ev yaşam ürünleri illüstrasyonu"><div class="art-glow"></div><div class="art-tag">UYSAL<br><b>AVM</b></div><div class="sofa"><span></span></div><div class="plant"><i></i><i></i><i></i><b></b></div><div class="lamp"><i></i><b></b></div><div class="art-caption">EVİNİZİN<br><strong>YENİ HALİ</strong></div></div>
+  </div>
+  <div class="trust-row"><div><b>✦</b><span>Geniş ürün seçeneği</span></div><div><b>⌁</b><span>Kolay iletişim</span></div><div><b>♡</b><span>Size özel fırsatlar</span></div></div>
+  <div class="section-head"><div><span class="eyebrow dark">KEŞFEDİN</span><h2>Alışveriş kategorileri</h2></div><button data-go="categories">Tümünü gör <b>↗</b></button></div>
+  <div id="homeCats" class="category-grid"></div>
+  <div class="campaign-banner"><div><span class="eyebrow">UYSAL AVM FIRSATLARI</span><h2>Aradığınız fırsat<br>burada olabilir.</h2><p>Güncel kampanyalarımızı inceleyin.</p><button class="light" data-go="campaigns">Kampanyaları gör ↗</button></div><div class="sale-stamp">ÖZEL<br><b>FIRSATLAR</b><small>UYSAL AVM</small></div></div>
+  <div class="section-head"><div><span class="eyebrow dark">VİTRİN</span><h2>Öne çıkan ürünler</h2></div><button data-go="categories">Kataloğu incele <b>↗</b></button></div>
+  <div id="homeProducts" class="product-grid"></div>
+  <div class="contact-strip"><div class="contact-symbol">✆</div><div><b>Karar vermeden önce bize danışın.</b><span>Ürün ve kampanyalar hakkında bilgi alın.</span></div><a href="https://wa.me/902247731200" target="_blank" rel="noopener">WhatsApp ↗</a></div>
+</section>
+<section id="categories" class="page"><div class="page-intro"><span class="eyebrow dark">UYSAL AVM KATALOĞU</span><h1>Kategoriler</h1><p>İhtiyacınız olanı kolayca bulun.</p></div><div id="allCats" class="category-grid"></div><div class="section-head"><div><span class="eyebrow dark">ÜRÜN SEÇKİSİ</span><h2>Ürünlerimiz</h2></div></div><div id="allProducts" class="product-grid"></div></section>
+<section id="campaigns" class="page"><div class="page-intro"><span class="eyebrow dark">UYSAL AVM'DE</span><h1>Kampanyalar</h1><p>Güncel fırsatlarımızı keşfedin.</p></div><div id="allCampaigns" class="campaign-grid"></div></section>
+<section id="favorites" class="page"><div class="page-intro"><span class="eyebrow dark">SİZE ÖZEL</span><h1>Favorilerim</h1><p>Beğendiğiniz ürünleri burada bulabilirsiniz.</p></div><div id="favProducts" class="product-grid"></div></section>
+<section id="contact" class="page"><div class="page-intro"><span class="eyebrow dark">BİZİMLE İLETİŞİME GEÇİN</span><h1>Size yardımcı olalım.</h1><p>Ürünlerimiz ve kampanyalarımız hakkında bilgi alın.</p></div><div class="contact-card"><div class="contact-icon">✆</div><h2>Uysal AVM yanınızda.</h2><p>Yenişehir ve İznik mağazalarımızla iletişime geçin.</p><a class="primary" href="tel:02247731200">0224 773 12 00</a><a class="whatsapp" href="https://wa.me/902247731200" target="_blank" rel="noopener">WhatsApp ile iletişim ↗</a></div></section>
+<section id="detail" class="page"><button class="back" data-back>← Geri</button><div id="detailContent"></div></section>
+</main>
+<nav class="tabs"><button class="tab selected" data-go="home"><span>⌂</span>Ana Sayfa</button><button class="tab" data-go="categories"><span>▦</span>Kategoriler</button><button class="tab" data-go="campaigns"><span>✳</span>Kampanyalar</button><button class="tab" data-go="favorites"><span>♡</span>Favoriler</button><button class="tab" data-go="contact"><span>☏</span>İletişim</button></nav>
+<div id="toast" role="status"></div><script src="config.js"></script><script src="app.js"></script>
+</body></html>

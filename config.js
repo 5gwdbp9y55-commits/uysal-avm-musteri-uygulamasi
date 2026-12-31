@@ -1,0 +1,1 @@
+window.UYSAL_CONFIG = { supabaseUrl: "https://suzhiyawjxqxidiuwkjs.supabase.co", supabaseKey: "sb_publishable_ibQ80gxeNuKhMYppjypl8g_gNgHlGzw" };

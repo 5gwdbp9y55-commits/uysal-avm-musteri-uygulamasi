@@ -1,0 +1,1 @@
+{"name": "Uysal AVM", "short_name": "Uysal AVM", "start_url": "./", "display": "standalone", "background_color": "#faf8f9", "theme_color": "#741536", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}]}
