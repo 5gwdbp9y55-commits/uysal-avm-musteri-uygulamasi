@@ -16,6 +16,7 @@ function categoryCard(c){
  else if(n.includes('tekstil'))src='./assets/categories/textile.jpg';
  else if(n.includes('küçük'))src='./assets/categories/small-appliances.jpg';
  else if(n.includes('teknoloji'))src='./assets/categories/technology.jpg';
+ else if(n.includes('baza')||n.includes('yatak'))src='./assets/categories/baza-yatak.jpg.png';
  return `<button class="cat" data-category="${esc(c.id)}"><span class="cat-visual">${src?`<img src="${src}" alt="${esc(name(c))}" style="width:100%;height:100%;object-fit:cover">`:categoryIcon(c)}</span><strong>${esc(name(c))} ↗</strong></button>`;
 }
 function campaignCard(c){return `<article class="campaign"><h3>${esc(name(c))}</h3><p>${esc(c.description||'Kampanya detayları için mağazalarımızla iletişime geçin.')}</p></article>`}
