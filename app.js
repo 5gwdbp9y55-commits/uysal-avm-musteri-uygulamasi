@@ -1,7 +1,7 @@
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 let catalog={products:[],categories:[],campaigns:[]}, favorites=JSON.parse(localStorage.getItem('uysal_favs')||'[]'), previous='home';
 function toast(t){const e=$('#toast');e.textContent=t;e.style.display='block';setTimeout(()=>e.style.display='none',2200)}
-function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function esc(s){return String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'","&#39;")}
 function image(url,cls='thumb'){return url&&/^https?:\/\//.test(url)?`<img class="${cls}" src="${esc(url)}" loading="lazy" alt="">`:`<div class="${cls}"></div>`}
 function name(x){return x.name||x.title||'Ürün'}
 function go(id){if(id==='detail')previous=$$('.page.active')[0]?.id||'home';$$('.page').forEach(p=>p.classList.toggle('active',p.id===id));$$('.tab').forEach(t=>t.classList.toggle('selected',t.dataset.go===id));window.scrollTo(0,0)}
